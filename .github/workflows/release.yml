@@ -9,6 +9,11 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# Granted at the caller: a called workflow can only narrow permissions, and the
+# reusable workflow pushes the tag and creates the release.
+permissions:
+  contents: write
+
 jobs:
   release:
     if: >-
