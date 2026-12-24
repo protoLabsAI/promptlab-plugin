@@ -34,10 +34,13 @@ always does (an agent clobber is one restore away); pruned to `max_versions`.
 
 ## Install
 
+From a protoAgent checkout:
+
 ```bash
-# from protoAgent chat or CLI
-plugin install https://github.com/protoLabsAI/promptlab-plugin
+python -m server plugin install https://github.com/protoLabsAI/promptlab-plugin
 ```
+
+Or use **Settings → Plugins** in the console.
 
 Enable it in config (ships disabled):
 
